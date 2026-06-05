@@ -1,0 +1,15 @@
+C:\Users\shaxi\LearningC-\learning\bin\Debug\net10.0\learning.exe
+C:\Users\shaxi\LearningC-\learning\bin\Debug\net10.0\learning.deps.json
+C:\Users\shaxi\LearningC-\learning\bin\Debug\net10.0\learning.runtimeconfig.json
+C:\Users\shaxi\LearningC-\learning\bin\Debug\net10.0\learning.dll
+C:\Users\shaxi\LearningC-\learning\bin\Debug\net10.0\learning.pdb
+C:\Users\shaxi\LearningC-\learning\obj\Debug\net10.0\learning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shaxi\LearningC-\learning\obj\Debug\net10.0\learning.AssemblyInfoInputs.cache
+C:\Users\shaxi\LearningC-\learning\obj\Debug\net10.0\learning.AssemblyInfo.cs
+C:\Users\shaxi\LearningC-\learning\obj\Debug\net10.0\learning.csproj.CoreCompileInputs.cache
+C:\Users\shaxi\LearningC-\learning\obj\Debug\net10.0\learning.sourcelink.json
+C:\Users\shaxi\LearningC-\learning\obj\Debug\net10.0\learning.dll
+C:\Users\shaxi\LearningC-\learning\obj\Debug\net10.0\refint\learning.dll
+C:\Users\shaxi\LearningC-\learning\obj\Debug\net10.0\learning.pdb
+C:\Users\shaxi\LearningC-\learning\obj\Debug\net10.0\learning.genruntimeconfig.cache
+C:\Users\shaxi\LearningC-\learning\obj\Debug\net10.0\ref\learning.dll
